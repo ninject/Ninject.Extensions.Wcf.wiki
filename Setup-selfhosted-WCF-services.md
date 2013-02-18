@@ -9,14 +9,15 @@ Once this is done you can define WCF service configurations using the static met
 ```
 </pre>
 
-**Configure the service host using code**
+# Configure the service host using code
 There are other overloads that allow to configure the service host by specifying an action that is executed when the service host is created.
 
 <pre class="syntax brush-csharp">
 ```text
-    NinjectWcfConfiguration.Create<TimeService, NinjectServiceSelfHostFactory>(servicehost => servicehost.AddServiceEndpoint( ... ));
+    NinjectWcfConfiguration.Create<TimeService, NinjectServiceSelfHostFactory>(
+        servicehost => servicehost.AddServiceEndpoint( ... ));
 ```
 </pre>
 
-**Configure the service host using App.config**
+# Configure the service host using App.config
 The WCF services can be configured using the usual way in the <services> section of the App.config
