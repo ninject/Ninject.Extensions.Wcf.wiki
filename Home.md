@@ -7,3 +7,4 @@ This extension adds suport for dependency injection for WCF services.
 
 ## Documentation: 
 * [[Setup selfhosted WCF services]]
+* [[Setup IIS hosted WCF services]]
