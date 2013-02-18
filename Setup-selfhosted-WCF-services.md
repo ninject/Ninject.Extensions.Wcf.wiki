@@ -9,6 +9,10 @@ Once this is done you can define WCF service configurations using the static met
 ```
 </pre>
 
+There are two factories you can choose from:
+* **NinjectServiceSelfHostFactory** is for normal web services
+* **NinjectWebServiceSelfHostFactory ** can be used for REST web services
+
 # Configure the service host using code
 There are other overloads that allow to configure the service host by specifying an action that is executed when the service host is created.
 
