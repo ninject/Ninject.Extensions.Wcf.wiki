@@ -13,3 +13,26 @@ private void RegisterRoutes()
 }
 ```
 </pre>
+
+If you derive from NinjectHttpApplication then call this method like this:
+
+<pre class="syntax brush-csharp">
+```text
+protected override void OnApplicationStarted()
+{
+    base.OnApplicationStarted();
+    RegisterRoutes();
+}
+```
+</pre>
+
+If you use App_Start to configure Ninject then call it like this:
+
+<pre class="syntax brush-csharp">
+```text
+void Application_Start(object sender, EventArgs e)
+{
+    RegisterRoutes();
+}
+```
+</pre>
