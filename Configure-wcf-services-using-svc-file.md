@@ -7,10 +7,8 @@ Therefore open the svc file and add a _Factory_ attribute to the _ServiceHost_ c
 
 Example svc file:
 
-<pre class="syntax brush-xml">
-```text
+```xml
 <%@ ServiceHost 
 Language="C#" Debug="true" Service="WcfTimeService.TimeService.TimeService" CodeBehind="TimeService.svc.cs" 
 Factory="Ninject.Extensions.Wcf.NinjectServiceHostFactory" %>
 ```
-</pre>
