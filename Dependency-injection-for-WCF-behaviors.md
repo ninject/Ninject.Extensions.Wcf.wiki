@@ -1,5 +1,6 @@
 From version 3.2, this extension support dependency injection for WCF behaviors:
-config file
+
+config file:
 ```xml
 <system.serviceModel>
 ...
