@@ -1,4 +1,4 @@
-From version 3.2, this extension support dependency injection for WCF behaviors:
+Starting from version 3.2, this extension supports dependency injection for WCF behaviors:
 
 config file:
 ```xml
@@ -16,4 +16,4 @@ When application start, set the kernel:
 ```C#
 BaseNinjectBehaviorExtensionElement.SetKernel(yourKernel);
 ```
-Or just use the bootstrapper.
+Or just use Ninject.Web.Common's bootstrapper.
