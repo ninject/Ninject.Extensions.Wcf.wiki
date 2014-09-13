@@ -12,8 +12,3 @@ config file:
 ...
 </system.serviceModel>
 ```
-When application start, set the kernel:
-```C#
-BaseNinjectBehaviorExtensionElement.SetKernel(yourKernel);
-```
-Or just use Ninject.Web.Common's bootstrapper.
