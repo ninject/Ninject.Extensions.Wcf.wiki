@@ -9,6 +9,8 @@ Example svc file:
 
 ```aspx
 <%@ ServiceHost 
-Language="C#" Debug="true" Service="WcfTimeService.TimeService.TimeService" CodeBehind="TimeService.svc.cs" 
+Language="C#" Debug="true" 
+Service="WcfTimeService.TimeService.TimeService" 
+CodeBehind="TimeService.svc.cs" 
 Factory="Ninject.Extensions.Wcf.NinjectServiceHostFactory" %>
 ```
