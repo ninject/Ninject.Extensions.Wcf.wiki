@@ -31,4 +31,4 @@ Note: You're likely to get the following warning:
 
 > The element 'behavior' has invalid child element 'yourBehaviorName' List of possible elements expected......
 
-From what Google tells me, this cannot be removed, but if you mange it, please update this page!
+From what Google tells me this cannot be removed, but if you mange it then please update this page!
