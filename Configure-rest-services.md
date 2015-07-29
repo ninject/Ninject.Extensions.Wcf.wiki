@@ -2,8 +2,7 @@ Rest services can either by configured using using [svc files](https://github.co
 
 For the later add a RegisterRoutes method to the global.asax like this:
 
-<pre class="syntax brush-csharp">
-```text
+```
 private void RegisterRoutes()
 {
     // We replace WebServiceHostFactory with NinjectWebServiceHostFactory so Ninject can handle creation of
@@ -12,27 +11,22 @@ private void RegisterRoutes()
     RouteTable.Routes.Add(new ServiceRoute("Service1", new NinjectWebServiceHostFactory(), typeof(Service1)));
 }
 ```
-</pre>
 
 If you derive from NinjectHttpApplication then call this method like this:
 
-<pre class="syntax brush-csharp">
-```text
+```
 protected override void OnApplicationStarted()
 {
     base.OnApplicationStarted();
     RegisterRoutes();
 }
 ```
-</pre>
 
 If you use App_Start to configure Ninject then call it like this:
 
-<pre class="syntax brush-csharp">
-```text
+```
 void Application_Start(object sender, EventArgs e)
 {
     RegisterRoutes();
 }
 ```
-</pre>
